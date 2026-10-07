@@ -13,15 +13,68 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ops/Systèmes/Ligne de commande/awk (traiter des colonnes).md",
+                "file": "Ops/Systèmes/Archives & transferts/tar & compression (archiver, restaurer).md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "awk (traiter des colonnes)"
+              "title": "tar & compression (archiver, restaurer)"
+            }
+          },
+          {
+            "id": "8a68e8ff3e20f0ca",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Ops/Systèmes/Stockage/Le swap.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Le swap"
+            }
+          },
+          {
+            "id": "cc3ecff8445725c7",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.13.6"
+              },
+              "icon": "lucide-book-up",
+              "title": "Notes de version 1.13.6"
+            }
+          },
+          {
+            "id": "228965dbdb44035f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Ops/Pratiques d'exploitation/Travail ingrat & dette technique (toil).md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Travail ingrat & dette technique (toil)"
+            }
+          },
+          {
+            "id": "41912947b79b9656",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.14.4"
+              },
+              "icon": "lucide-book-up",
+              "title": "Notes de version 1.14.4"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -41,7 +94,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Explorateur de fichiers"
@@ -174,22 +229,42 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "canvas:Créer un nouveau canvas": false,
       "switcher:Ouvrir le sélecteur rapide": false,
       "graph:Ouvrir la vue graphique": false,
-      "canvas:Créer une nouvelle toile": false,
       "daily-notes:Ouvrir la note quotidienne": false,
       "templates:Insérer le modèle": false,
       "command-palette:Ouvrir la palette de commandes": false,
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "470d6c697f85e06a",
+  "active": "41912947b79b9656",
   "lastOpenFiles": [
+    "Ops/Pratiques d'exploitation/Patch management, baselines & drift.md",
+    "Ops/Pratiques d'exploitation/Capacity planning & responsabilités de l'admin.md",
+    "Ops/Systèmes/Processus & services/systemd & les services.md",
+    "Ops/Systèmes/📋 Linux - Cheat Sheet.md",
+    "Ops/Systèmes/📋 Sécurité Linux - Cheat Sheet.md",
+    "Ops/Systèmes/🐧 Systèmes Linux (MOC).md",
+    "🗺️ Carte du savoir.md",
+    "Ops/Systèmes/Internals/Cgroups.md",
+    "Ops/Systèmes/Internals/Namespaces.md",
+    "Ops/Systèmes/Maintenance & dépannage/Surveiller un système (ressources & santé).md",
+    "Ops/Systèmes/Observation & performances/Démarrage, reboot & paramètres noyau.md",
+    "Ops/Systèmes/Processus & services/Jobs & arrière-plan (&, nohup, disown).md",
+    "Ops/Systèmes/Réseau/Configurer le réseau (Netplan, NetworkManager).md",
+    "Ops/Systèmes/Réseau/Bond & bridge (agrégation de liens).md",
+    "Ops/Systèmes/Scripts & automatisation/Personnaliser son shell (bash, zsh, fish).md",
+    "Ops/Systèmes/Scripts & automatisation/Fonctions (Bash).md",
+    "Ops/Systèmes/Utilisateurs & permissions/Utilisateurs & groupes.md",
+    "Ops/Systèmes/Utilisateurs & permissions/sudo & élévation de privilèges.md",
+    "Ops/Systèmes/Utilisateurs & permissions/Les permissions (chmod, chown).md",
+    "Ops/Systèmes/Ligne de commande/Naviguer & manipuler des fichiers.md",
+    "Ops/Systèmes/Ligne de commande/awk (traiter des colonnes).md",
     "README.md",
     "Ops/Systèmes/Ligne de commande/Rechercher (find, grep).md",
     "Ops/🛠️ Ops (MOC).md.tmp.34228.051df940e8f0",
     "Ops/Systèmes/📋 Linux - Cheat Sheet.md.tmp.34228.2136ebe7d164",
-    "Ops/Systèmes/📋 Sécurité Linux - Cheat Sheet.md",
     "Ops/Systèmes/📋 Sécurité Linux - Cheat Sheet.md.tmp.34228.3aa11458f5c8",
     "Ops/Systèmes/Stockage/Stockage réseau (NFS, SMB, iSCSI).md",
     "Ops/Systèmes/Stockage/Stockage réseau (NFS, SMB, iSCSI).md.tmp.34228.9cfd7cc420e3",
@@ -197,29 +272,9 @@
     "Ops/Systèmes/Processus & services/Les journaux (journald & journalctl).md.tmp.34228.a7fcf7db7f34",
     "Ops/Systèmes/Stockage/Performances disques (iostat, fio).md",
     "Ops/Systèmes/Stockage/Performances disques (iostat, fio).md.tmp.34228.ff6195f1ad17",
-    "Ops/Systèmes/Sécurité & durcissement/fapolicyd (liste blanche d'exécutables).md",
     "Ops/Systèmes/Sécurité & durcissement/fapolicyd (liste blanche d'exécutables).md.tmp.34228.a7ae6e33e465",
-    "Ops/Systèmes/Sécurité & durcissement/Durcir les points de montage (noexec, nosuid, nodev).md",
     "Ops/Systèmes/Sécurité & durcissement/Durcir les points de montage (noexec, nosuid, nodev).md.tmp.34228.db15f15520c4",
     "Ops/Systèmes/Processus & services/systemd & les services.md.tmp.34228.c1b025fed7e0",
-    "Ops/Systèmes/Stockage/Quotas disque & capacité.md",
-    "Ops/Systèmes/Stockage/Quotas disque & capacité.md.tmp.34228.5091037efbd4",
-    "Ops/Systèmes/Sécurité & durcissement/SELinux & AppArmor (contrôle d'accès obligatoire).md",
-    "Ops/Systèmes/Sécurité & durcissement/ACL (permissions fines).md",
-    "Ops/Systèmes/eBPF/Sécurité eBPF (surface d'attaque, rootkits, durcissement).md",
-    "Ops/Systèmes/Stockage/Chiffrement de disque (LUKS).md",
-    "Ops/Systèmes/Sécurité & durcissement/Déléguer & durcir sudo (sudoers).md",
-    "Ops/Systèmes/Sécurité & durcissement/Sandboxing systemd (durcir un service).md",
-    "Ops/Systèmes/eBPF/Tracer avec eBPF (bpftrace, BCC, libbpf).md",
-    "Ops/Systèmes/Stockage/RAID logiciel (mdadm).md",
-    "Ops/Pratiques d'exploitation/Capacity planning & responsabilités de l'admin.md",
-    "Ops/Systèmes/Fondamentaux/Anatomie d'une commande & obtenir de l'aide (man).md",
-    "Ops/Systèmes/Sécurité & durcissement/Modules noyau, GRUB & noyau durci (KSPP).md",
-    "Ops/Systèmes/eBPF/eBPF (maps, vérificateur, CO-RE & BTF).md",
-    "Ops/Systèmes/Sécurité & durcissement/Authentification centralisée (LDAP & SSSD).md",
-    "Ops/Systèmes/Stockage/Le swap.md",
-    "Ops/Pratiques d'exploitation/Patch management, baselines & drift.md",
-    "Ops/Systèmes/Fondamentaux/Variables d'environnement & expansions du shell.md",
-    "Ops/Systèmes/Sécurité & durcissement/Administrer les comptes (politique de mots de passe, comptes de service).md"
+    "Ops/Systèmes/Stockage/Quotas disque & capacité.md.tmp.34228.5091037efbd4"
   ]
 }
